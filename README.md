@@ -218,11 +218,19 @@ Intelligent-Infrastructure-Automation-Platform/
 │   ├── 📂 environments/dev/                     # Root dev environment composition
 │   └── 📂 modules/                              # VPC, EKS, and IAM security modules
 │
-└── 📂 manifests/                                # Kubernetes Base Manifests
-    ├── 📄 deployment.yaml                       # Least-privilege container pods
-    ├── 📄 service.yaml                          # ClusterIP / LoadBalancer service definitions
-    ├── 📄 ingress.yaml                          # HTTP/HTTPS routing specifications
-    └── 📄 serviceaccount.yaml                   # Token mounting disabled by default
+├── 📂 manifests/                                # Kubernetes Base Manifests
+│   ├── 📄 deployment.yaml                       # Least-privilege container pods
+│   ├── 📄 service.yaml                          # ClusterIP / LoadBalancer service definitions
+│   ├── 📄 ingress.yaml                          # HTTP/HTTPS routing specifications
+│   └── 📄 serviceaccount.yaml                   # Token mounting disabled by default
+│
+└── 📂 Documentation/                            # DEPI Graduation Project Deliverables
+    ├── 📄 IIAP-DEPI-Infographic.pdf             # Project architecture & overview infographic
+    ├── 📄 IIAP_Presentation.pptx                # Final graduation presentation deck
+    ├── 📄 Intelligent_Infrastructure_Automation_Platform_Project_Plan.docx
+    ├── 📄 Intelligent_Infrastructure_Automation_Platform_Requirements_Gathering.docx
+    ├── 📄 Intelligent_Infrastructure_Automation_Platform_System_Analysis_and_Design.docx
+    └── 📄 Literature_Review_Intelligent_Infrastructure_Automation_Platform_IEEE.docx
 ```
 
 ---
@@ -419,6 +427,14 @@ npm run build
 | **4** | System Analysis & Design | 9 Oct 2026 | 6 Nov 2026 | ✅ Completed |
 | **5** | Implementation (Source Code & CI/CD Pipeline) | 16 Oct 2026 | 30 Nov 2026 | ✅ Completed |
 | **6** | Final Presentation, Testing & Reports | 16 Oct 2026 | 4 Dec 2026 | ✅ Completed |
+
+### 📚 Project Deliverables (`Documentation/`)
+- [Project Plan](./Documentation/Intelligent_Infrastructure_Automation_Platform_Project_Plan.docx)
+- [Literature Review (IEEE)](./Documentation/Literature_Review_Intelligent_Infrastructure_Automation_Platform_IEEE.docx)
+- [Requirements Gathering](./Documentation/Intelligent_Infrastructure_Automation_Platform_Requirements_Gathering.docx)
+- [System Analysis & Design](./Documentation/Intelligent_Infrastructure_Automation_Platform_System_Analysis_and_Design.docx)
+- [Project Infographic (PDF)](./Documentation/IIAP-DEPI-Infographic.pdf)
+- [Final Presentation (PPTX)](./Documentation/IIAP_Presentation.pptx)
 
 ---
 
