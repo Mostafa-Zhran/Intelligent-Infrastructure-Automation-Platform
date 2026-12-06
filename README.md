@@ -147,7 +147,7 @@ Every project deployment submitted through the platform is processed through a s
 | **Framework** | React 18.3, TypeScript 5.6 | Strict type-checked component architecture |
 | **Tooling** | Vite 5.4, PostCSS, Tailwind CSS | Lightning-fast HMR and utility-first styling |
 | **3D & Graphics** | Three.js 0.186 | Interactive cyber-infrastructure visual scene |
-| **Data Viz** | Recharts 2.15 | Deployment velocity & system performance graphs |
+| **Data Viz** | Recharts 3.11 | Deployment velocity & system performance graphs |
 | **Icons** | Lucide React | Clean, modern developer iconography |
 
 ### Backend Architecture
@@ -157,6 +157,7 @@ Every project deployment submitted through the platform is processed through a s
 | **Database & ORM** | PostgreSQL 14+, Prisma ORM 7.10 | Type-safe queries, migration management |
 | **Driver Adapter** | `@prisma/adapter-pg`, `pg 8.23` | Native pooler support (Supabase / AWS RDS) |
 | **Security & Crypto** | `bcrypt 6.0`, `jsonwebtoken 9.0` | Cost factor 12 password hashing & signed tokens |
+| **SSH & Remote Exec** | `ssh2 1.17` | Encrypted SSH provisioning & EC2 container controls |
 | **Validation** | Joi 18.2 | Strict schema validation on all incoming requests |
 | **Documentation** | Swagger UI, swagger-jsdoc | OpenAPI 3.0 specification & interactive UI |
 | **Email Delivery** | Nodemailer 10.1, Resend 6.33 | Transactional emails for password resets |
@@ -169,6 +170,8 @@ Every project deployment submitted through the platform is processed through a s
 Intelligent-Infrastructure-Automation-Platform/
 ├── 📄 README.md                                 # Comprehensive platform documentation
 ├── 📄 package.json                              # Root workspace scripts
+├── 📄 Dockerfile                                # Production backend container image
+├── 📄 nixpacks.toml                             # Railway build & runtime configuration
 ├── 📄 vercel.json                               # Production SPA rewrite configuration
 ├── 📄 .gitignore
 │
@@ -191,13 +194,13 @@ Intelligent-Infrastructure-Automation-Platform/
 │       └── 📂 types/                            # Core TypeScript interfaces
 │
 ├── 📂 backend/                                  # Node.js + Express 5 REST API
-│   ├── 📄 server.js                             # HTTP server bootstrap
 │   ├── 📄 package.json                          # Dependencies & test runners
 │   ├── 📄 prisma.config.js                      # Prisma CLI configuration
 │   ├── 📂 prisma/
 │   │   ├── 📄 schema.prisma                     # Complete PostgreSQL relational schema
 │   │   └── 📂 migrations/                       # Incremental SQL migration history
 │   ├── 📂 src/
+│   │   ├── 📄 server.js                         # HTTP server bootstrap
 │   │   ├── 📄 app.js                            # Express pipeline & CORS configuration
 │   │   ├── 📂 config/                           # Swagger & CORS configs
 │   │   ├── 📂 db/                               # Prisma client connection singleton
@@ -415,7 +418,7 @@ npm run build
 | **3** | Requirements Gathering | 9 Oct 2026 | 16 Oct 2026 | ✅ Completed |
 | **4** | System Analysis & Design | 9 Oct 2026 | 6 Nov 2026 | ✅ Completed |
 | **5** | Implementation (Source Code & CI/CD Pipeline) | 16 Oct 2026 | 30 Nov 2026 | ✅ Completed |
-| **6** | Final Presentation, Testing & Reports | 16 Oct 2026 | 4 Dec 2026 | 🚀 In Progress |
+| **6** | Final Presentation, Testing & Reports | 16 Oct 2026 | 4 Dec 2026 | ✅ Completed |
 
 ---
 
