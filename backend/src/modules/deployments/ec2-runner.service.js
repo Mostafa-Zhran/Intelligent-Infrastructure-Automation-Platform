@@ -239,12 +239,12 @@ async function writeEnvFile(conn, projectId, envVars = {}, onLog = () => {}) {
 
     log(`Writing ${Object.keys(envVars).length} environment variables to ${envFilePath}`);
 
-    // Build the env file content and write atomically via printf
+    // Build Docker --env-file content: Docker passes values verbatim (does NOT strip quotes),
+    // so never wrap values in single/double quotes. Strip newlines to keep one KEY=VALUE per line.
     const envContent = Object.entries(envVars)
         .map(([k, v]) => {
-            // Escape single quotes in values for shell safety
-            const safeValue = String(v).replace(/'/g, "'\\''");
-            return `${k}='${safeValue}'`;
+            const cleanValue = String(v ?? '').replace(/\r?\n/g, ' ');
+            return `${k}=${cleanValue}`;
         })
         .join('\n');
 
